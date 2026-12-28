@@ -15,16 +15,14 @@ User and group management, file ownership, permissions and SSH server configurat
 
 - Originally completed using Killercoda.
 - Original GitHub submission: `https://github.com/6705142030-design/server-os-labs`
-
-[Lab 1 - Ubuntu Server Basics (PDF)](%5B6705142030%5D%20Lab_%281%29%20Ubuntu_Server_Basics.pdf)
+- Status: Submitted separately (supporting PDF not included in this repository).
 
 ### Lab 2 - DHCP Server Setup
 
 DHCP server configuration, IP address allocation, client reservation and service verification.
 
 - Resubmission repository: `https://github.com/6705142030-design/Resubmission-of-the-DHCP-`
-
-[Lab 2 - DHCP Server Setup (PDF)](%5B6705142030%5D%20Lab_%282%29%20DHCP_Server_Setup.pdf)
+- Status: Submitted separately (supporting PDF not included in this repository).
 
 ### Lab 11 - Cron
 
@@ -46,6 +44,6 @@ Linux firewall configuration, network access control and server security exercis
 
 ### NFS - File Sharing Deployment
 
-NFS file sharing assignment record for the individual assignment repository.
+NFS file sharing deployment assignment for Ubuntu workstations.
 
-[NFS - Assignment Submission Record (PDF)](%5B6705142030%5D%20NFS_Assignment.pdf)
+- Status: Submitted separately (supporting PDF not included in this repository).
